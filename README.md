@@ -1,6 +1,6 @@
 # PDF Transcriber
 
-PDF Transcriber is planned as a local-only Python CLI and review UI for converting scanned books into narration-ready text with token-level provenance. The project is currently at the Phase 0 inspection gate; no processing pipeline has been implemented.
+PDF Transcriber is planned as a local-only Python CLI and review UI for converting scanned books into narration-ready text with token-level provenance. Phase 0 is approved and the project is ready for Phase 1 technology research and benchmarking; no processing pipeline has been implemented.
 
 ## Current Status
 

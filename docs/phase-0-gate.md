@@ -120,10 +120,12 @@ Responses received 2026-08-18:
 1. Additional representative material cannot be supplied. The missing hard cases remain unverified limitations; they must not be represented as corpus-tested.
 2. Supported lexicon priority is English primary and Spanish secondary. This is a product requirement distinct from the observed corpus, which is primarily Spanish.
 3. The three proposed worked examples are approved.
-4. Pending: the proposed eight-PDF-page ground-truth fixture set has not yet been approved or changed.
+4. Approved with the overall Phase 0 approval: use PDF pages 9, 10, 48, 125, 136, 139, 143, and 147 for the proposed ground-truth fixture set.
 5. Approved: emphasis is preserved in sidecar span metadata while `.txt` remains plain text by default.
 6. Approved: Phase 1 may install local-only benchmark dependencies and download model weights for offline use. Document data must remain local.
 7. Approved: enabled author-written footnotes and captions count as author's text; editorial references, bibliography, index, and publisher material are excluded by default.
 8. Approved: report raw, explained, and unexplained insertion rates, with unexplained insertions targeting zero.
 
-Phase 1 must not begin until response 4 is resolved and Phase 0 is explicitly approved.
+## Gate Decision
+
+Phase 0 was approved by the user on 2026-08-18. Phase 1 may begin, but no ground-truth transcription or pipeline implementation is authorized before its respective later gate.
