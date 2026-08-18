@@ -43,7 +43,7 @@ No runtime configuration is defined at Phase 0.
 
 ## Current Status
 
-Phase 0 was approved on 2026-08-18. Phase 1 technology research and bake-off may begin. No pipeline or evaluation code exists.
+Phase 0 was approved on 2026-08-18. Phase 1 technology research is in progress; accuracy benchmarking awaits human transcription under `benchmarks/ground_truth/`. No pipeline or evaluation code exists.
 
 ## Future Integration
 

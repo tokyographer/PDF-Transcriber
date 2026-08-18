@@ -1,0 +1,44 @@
+source_sha256 = "917bd1bbe5c00e572e324365b65b1efaadb46b7329b9741318eca1eb11c3f800"
+source_pdf = "uploads/LIBRO-LA-INTELIGENCIA-ESPIRITUAL-DE-ZOHAR-Y-MARSCHALL (1).pdf"
+image_dpi = 300
+status = "awaiting_human_transcription"
+
+[[fixtures]]
+pdf_page = 9
+left = "pdf_page_009_left.txt"
+right = "pdf_page_009_right.txt"
+
+[[fixtures]]
+pdf_page = 10
+left = "pdf_page_010_left.txt"
+right = "pdf_page_010_right.txt"
+
+[[fixtures]]
+pdf_page = 48
+left = "pdf_page_048_left.txt"
+right = "pdf_page_048_right.txt"
+
+[[fixtures]]
+pdf_page = 125
+left = "pdf_page_125_left.txt"
+right = "pdf_page_125_right.txt"
+
+[[fixtures]]
+pdf_page = 136
+left = "pdf_page_136_left.txt"
+right = "pdf_page_136_right.txt"
+
+[[fixtures]]
+pdf_page = 139
+left = "pdf_page_139_left.txt"
+right = "pdf_page_139_right.txt"
+
+[[fixtures]]
+pdf_page = 143
+left = "pdf_page_143_left.txt"
+right = "pdf_page_143_right.txt"
+
+[[fixtures]]
+pdf_page = 147
+left = "pdf_page_147_left.txt"
+right = "pdf_page_147_right.txt"
