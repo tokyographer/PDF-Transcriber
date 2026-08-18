@@ -113,4 +113,17 @@ This is a proposal only. The user must confirm the page set before manually tran
 7. For narration filtering, does "author's text" include author-written footnotes and captions when their settings are enabled, while editorial references, bibliography, index, and publisher material remain excluded by default?
 8. Do you approve splitting insertion rate into unexplained insertions (target zero) and explained insertions from logged allow-listed transformations, while also reporting the raw total?
 
-Phase 1 must not begin until these gate questions are answered and Phase 0 is approved.
+## Gate Responses
+
+Responses received 2026-08-18:
+
+1. Additional representative material cannot be supplied. The missing hard cases remain unverified limitations; they must not be represented as corpus-tested.
+2. Supported lexicon priority is English primary and Spanish secondary. This is a product requirement distinct from the observed corpus, which is primarily Spanish.
+3. The three proposed worked examples are approved.
+4. Pending: the proposed eight-PDF-page ground-truth fixture set has not yet been approved or changed.
+5. Approved: emphasis is preserved in sidecar span metadata while `.txt` remains plain text by default.
+6. Approved: Phase 1 may install local-only benchmark dependencies and download model weights for offline use. Document data must remain local.
+7. Approved: enabled author-written footnotes and captions count as author's text; editorial references, bibliography, index, and publisher material are excluded by default.
+8. Approved: report raw, explained, and unexplained insertion rates, with unexplained insertions targeting zero.
+
+Phase 1 must not begin until response 4 is resolved and Phase 0 is explicitly approved.
